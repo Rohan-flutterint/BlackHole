@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>3D Relativistic Black Hole Simulator</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #060915;
+      --panel: rgba(11, 15, 28, 0.78);
+      --text: #ecf3ff;
+      --muted: #b8c7e7;
+      --accent: #ff7b2f;
+      --accent2: #5bc4ff;
+      --border: rgba(255, 255, 255, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background:
+        radial-gradient(1200px 600px at 70% 20%, #17264a55 0%, transparent 75%),
+        radial-gradient(1000px 500px at 20% 80%, #2f1a0f55 0%, transparent 74%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Space Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+      overflow: hidden;
+    }
+
+    #glcanvas {
+      width: 100vw;
+      height: 100vh;
+      display: block;
+      outline: none;
+    }
+
+  </style>
+</head>
+<body>
+  <canvas id="glcanvas" tabindex="1"></canvas>
+
+  <script src="mq_js_bundle.js?v=20260329b"></script>
+  <script>
+    load("blackhole_sim.wasm?v=20260329b");
+  </script>
+</body>
+</html>

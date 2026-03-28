@@ -1,0 +1,6 @@
+[
+  {
+    "type": "pageerror",
+    "text": "RuntimeError: unreachable"
+  }
+]
